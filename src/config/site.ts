@@ -1,11 +1,11 @@
-import type { SiteConfig, NavLink } from './types';
+import type { SiteConfig, NavLink } from './types.ts';
 
 export const site: SiteConfig = {
   "slug": "surf-haven-bude",
   "name": "Surf Haven",
   "shortName": "Surf Haven",
   "tagline": "Luxury bed and breakfast in Bude, just minutes from the beach",
-  "intro": "Breakfast-only B&B. A freshly cooked English/Cornish breakfast is included and served daily (approx 08:00–09:00), consistently rated as one of the highlights of a stay, with a good choice and freshly ",
+  "intro": "Breakfast-only B&B. A freshly cooked English/Cornish breakfast is included and served daily (approx 08:00–09:00), consistently rated as one of the highlights of a stay, with a good choice and freshly ground coffee.",
   "type": "Guest House",
   "established": "",
   "siteUrl": "https://surf-haven-bude.vercel.app",
@@ -116,13 +116,13 @@ export const site: SiteConfig = {
         "name": "Superior King",
         "desc": "Spacious king double (~24 m²), sleeps 2, large en-suite bathroom, sea/golf views from some aspects.",
         "price": "",
-        "image": "img-02.jpg"
+        "image": "img-01.jpg"
       },
       {
         "name": "Superior Double",
         "desc": "Spacious double room (~25 m²), sleeps 2, large en-suite with walk-in shower.",
         "price": "",
-        "image": "img-03.jpg"
+        "image": "img-09.jpg"
       },
       {
         "name": "Superior Twin",
@@ -134,7 +134,7 @@ export const site: SiteConfig = {
         "name": "Standard King / Standard Double",
         "desc": "Comfortable standard room (~18 m²), sleeps 2, en-suite with all the same quality linen and in-room extras.",
         "price": "indicative from ~£/$94 per night (aggregator)",
-        "image": "img-05.jpg"
+        "image": "img-13.jpg"
       }
     ]
   },
@@ -199,40 +199,53 @@ export const site: SiteConfig = {
   "images": [
     "img-00.jpg",
     "img-01.jpg",
-    "img-02.jpg",
-    "img-03.jpg",
     "img-04.jpg",
-    "img-05.jpg",
     "img-06.jpg",
     "img-07.jpg",
     "img-08.jpg",
     "img-09.jpg",
-    "img-10.jpg",
     "img-11.jpg",
     "img-12.jpg",
     "img-13.jpg",
     "img-14.jpg",
-    "img-15.jpg",
-    "img-16.jpg",
     "img-17.jpg",
     "img-18.jpg",
-    "img-19.jpg",
     "img-20.jpg",
     "img-21.jpg"
   ],
-  "hero": "img-00.jpg",
+  "hero": "img-07.jpg",
   "featured": [
     "img-01.jpg",
-    "img-02.jpg",
-    "img-03.jpg",
     "img-04.jpg",
-    "img-05.jpg",
-    "img-06.jpg"
+    "img-06.jpg",
+    "img-00.jpg",
+    "img-07.jpg",
+    "img-08.jpg"
   ],
   "videoUrls": [
     "https://vimeo.com/371460651",
     "https://player.vimeo.com/video/371460651"
   ],
+  "focal": {
+    "img-00.jpg": "30% 55%",
+    "img-01.jpg": "35% 60%",
+    "img-04.jpg": "40% 45%",
+    "img-06.jpg": "35% 60%",
+    "img-07.jpg": "45% 60%",
+    "img-08.jpg": "30% 45%",
+    "img-09.jpg": "50% 65%",
+    "img-11.jpg": "50% 25%",
+    "img-13.jpg": "45% 70%",
+    "img-14.jpg": "55% 65%",
+    "img-17.jpg": "50% 60%",
+    "img-20.jpg": "45% 60%",
+    "img-21.jpg": "45% 65%"
+  },
+  "design": {
+    "display": "coast",
+    "hero": "typographic",
+    "order": "rooms-led"
+  },
   "theme": {
     "mode": "light",
     "primary": "#0E7C9B",
